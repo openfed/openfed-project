@@ -138,7 +138,7 @@ This project defines and uses custom Composer installer types using:
 
 Both plugins have to be enabled in `config.allow-plugins`, together with `symfony/runtime`, which Drupal 11.4 requires.
 
-The `theme-library` and `simplesamlphp-module` types are declared by default, so `smillart/framework-sass-source-files` is installed in `docroot/libraries/_sass-framework`. The example below only shows how to place it in a custom theme instead.
+The `theme-library` type is declared by default, so `smillart/framework-sass-source-files` is installed in `docroot/libraries/_sass-framework`. The example below only shows how to place it in a custom theme instead.
 
 #### [_sass-framework](https://openfed.github.io/openfed-libraries/#sass)
 
