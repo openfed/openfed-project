@@ -48,8 +48,7 @@
         },
         "installer-types": [
             "openfed-ckeditor-plugin",
-            "openfed-ckeditor-template",
-            "simplesamlphp-module"
+            "openfed-ckeditor-template"
         ],
         "installer-paths": {
             "docroot/core": [
@@ -73,9 +72,6 @@
             ],
             "docroot/libraries/ckeditor/plugins/{$name}": [
                 "type:openfed-ckeditor-plugin"
-            ],
-            "docroot/libraries/simplesamlphp/modules/{$name}": [
-                "type:simplesamlphp-module"
             ]
         },
         "drupal-scaffold": {

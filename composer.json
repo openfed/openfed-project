@@ -41,8 +41,7 @@
         },
         "installer-types": [
             "openfed-ckeditor-plugin",
-            "openfed-ckeditor-template",
-            "simplesamlphp-module"
+            "openfed-ckeditor-template"
         ],
         "installer-paths": {
             "docroot/core": [
@@ -66,9 +65,6 @@
             ],
             "docroot/libraries/ckeditor/plugins/{$name}": [
                 "type:openfed-ckeditor-plugin"
-            ],
-            "docroot/libraries/simplesamlphp/modules/{$name}": [
-                "type:simplesamlphp-module"
             ]
         },
         "drupal-scaffold": {
@@ -83,15 +79,13 @@
             "php": "8.1"
         },
         "allow-plugins": {
-            "simplesamlphp/composer-module-installer": true,
             "composer/installers": true,
             "oomphinc/composer-installers-extender": true,
             "cweagans/composer-patches": true,
             "drupal/console-extend-plugin": true,
             "drupal/core-composer-scaffold": true,
             "wikimedia/composer-merge-plugin": true,
-            "szeidler/composer-patches-cli": true,
-            "simplesamlphp/composer-xmlprovider-installer": true
+            "szeidler/composer-patches-cli": true
         }
     }
 }
