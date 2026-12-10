@@ -1,5 +1,10 @@
 CHANGELOG
 =========
+10 December 2026 - Version 13.6.3
+------------------------------
+- Clarified the two-pass install process in the README.
+- Removed simpleSAMLphp from Openfed in favor of project-specific implementations.
+- Bumped PHP platform requirement to 8.3.
 
 25 February 2026 - Version 13.6.2
 ------------------------------
