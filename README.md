@@ -4,7 +4,7 @@ This is a project template for Drupal 11 sites built with the Openfed distributi
 
 ## Requirements
 
-- At least PHP 8.3 installed
+- At least PHP 8.4 installed
 - Composer 2.7 or newer (required by Drupal 11)
 
 ## File Structure
