@@ -1,5 +1,9 @@
 CHANGELOG
 =========
+15 December 2026 - Version 13.6.4
+------------------------------
+- Added compatibility with `masterminds/html5 2.12.0` (Drupal core issue: https://www.drupal.org/project/drupal/issues/3633064).
+
 10 December 2026 - Version 13.6.3
 ------------------------------
 - Clarified the two-pass install process in the README.

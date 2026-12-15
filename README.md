@@ -2,7 +2,7 @@ This is a project template for Drupal 10 sites built with the Openfed distributi
 
 ## Requirements
 
-- At least PHP 8.1 installed
+- At least PHP 8.3 installed
 - Composer 2.0
 
 ## File Structure
@@ -38,7 +38,7 @@ for your setup.
 After that you can create the project:
 
 ```
-composer create-project openfed/openfed-project:~13.6.1 MYPROJECT
+composer create-project openfed/openfed-project:~13.6.4 MYPROJECT
 ```
 
 #### Second pass: run `composer update` once more
