@@ -1,5 +1,9 @@
 CHANGELOG
 =========
+21 December 2026 - Version 13.6.5
+------------------------------
+- Removed the pin on `masterminds/html5` because `drupal/core-recommended` 10.6.24 requires `~2.13.0`.
+
 15 December 2026 - Version 13.6.4
 ------------------------------
 - Added compatibility with `masterminds/html5 2.12.0` (Drupal core issue: https://www.drupal.org/project/drupal/issues/3633064).
