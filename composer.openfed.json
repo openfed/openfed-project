@@ -20,7 +20,7 @@
         }
     ],
     "require": {
-        "openfed/openfed": "13.6.*",
+        "openfed/openfed": "dev-bugfix/atcl-2",
         "cweagans/composer-patches": "^1.7.0",
         "szeidler/composer-patches-cli": "^1.0"
     },
